@@ -18,3 +18,9 @@ Node.js supports CommonJS modules. These modules enables developers with the abi
 # Test Driven Development:
 Test driven development (TDD) is a methodology for writing code. It relies on a very short development cycle, which means that it expects developers to create small and testable features.
 
+# Continuous Integration:
+Continuous Integration (CI) is the process of regularly merging individually developed features of code into a shared repository as frequently as they are made. In the most basic setup, a team could simply use git to merge code into a master branch. 
+
+# Continuous Delivery:
+Continuous Delivery (CD) is the process of deploying software in short cycles by ensuring that software can be deployed at any time.
+

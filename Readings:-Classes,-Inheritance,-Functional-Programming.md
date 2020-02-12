@@ -20,9 +20,10 @@ When you use class and extends keywords internally JavaScript will still use pro
 * Writing good error messages is critical for finding and fixing bugs in deployed applications.
 
 ### Error Cheat Sheet
-> Type	Reason
-Error	generic error
-ReferenceError	an attempt was made to access a variable that is not defined
-SyntaxError	the javascript is not valid
-TypeError	a provided argument was no the allowable type
-SystemError	a Node.js error that occurs when a system error has occurred
+
+
+* **Error**	         _generic error_
+* **ReferenceError**     _an attempt was made to access a variable that is not defined_
+* **SyntaxError**	 _the javascript is not valid_
+* **TypeError**	         _a provided argument was no the allowable type_
+* **SystemError**	 _a Node.js error that occurs when a system error has occurred_
